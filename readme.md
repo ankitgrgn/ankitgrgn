@@ -1,44 +1,37 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1e2327&height=200&section=header&text=Ankit%20Guragain&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=business%20%C3%97%20data%20%C3%97%20words&descAlignY=60" width="100%"/>
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1e2327&height=180&section=header&text=Ankit%20Guragain&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BBA%20Student%20%7C%20Published%20Researcher&descSize=16&descAlignY=58" width="100%" alt="Ankit Guragain" />
-
-<p><i>Interested in how technology can improve business and finance in Nepal.</i></p>
-
-<a href="https://www.linkedin.com/in/ankitguragain"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://ankitguragain.com.np"><img src="https://img.shields.io/badge/Website-0e75b6?style=for-the-badge" alt="Website" /></a>
-<a href="https://scholar.google.com/citations?user=Urfg31MAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
-<a href="https://orcid.org/0009-0007-1831-0268"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0E75B6&center=true&vCenter=true&width=520&lines=BBA+student+%40+Nepal+Commerce+Campus;Research+%26+data+analysis;I+write+fiction+and+poetry+too)](https://ankitguragain.com.np)
 
 </div>
 
----
+### 🌙 About
+Third-year BBA student in Kathmandu who likes where **technology meets business**.
+I analyse data by day and write stories and poems by night.
 
-## 👤 About
-
-- 🎓 Bachelor of Business Administration (BBA), 6th semester, at [NCC](https://ncc.tu.edu.np/), Minbhawan, Nepal
-- 💼 Interests: banking, financial markets, and business technology
-- 🔬 Research focus: digital infrastructure and economic development in Nepal
-- 🌱 Currently learning: web development and Python for data analysis
-
-## 📚 Publication
-
+### 📄 Published research
 **Digital Infrastructure Development and Its Role in Bridging Nepal's Urban-Rural Economic Divide**
-Ankit Guragain, Binod Ghimire
-*Journal of Service Innovation and Sustainable Development*, August 2026
+A mixed-methods study (46 businesses, 33 individuals) using OLS regression.
+[Read it here](http://www.sc-press.com/sisd/article/view/268) · *Journal of Service, Innovation and Sustainable Development, 2026*
 
-A mixed-methods study examining how digital infrastructure affects economic disparities between urban and rural areas in Nepal, based on primary data from 46 businesses and 33 individual respondents, combined with national reports.
+### 🧰 Toolbox
+![SPSS](https://img.shields.io/badge/SPSS-1f4e79?style=for-the-badge&logo=ibm&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&logo=adobexd&logoColor=white)
 
-## 🛠️ Skills & Tools
+### ✍️ Off the clock
+Fiction, poetry and essays on my literary blog: **[ankitguragain.com.np](https://ankitguragain.com.np)**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=flat-square" alt="Adobe XD" />
+### 🌐 Find me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitguragain)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Urfg31MAAAAJ)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://ankitguragain.com.np)
 
-## 📫 Contact
-
-Connect with me on [LinkedIn](https://www.linkedin.com/in/ankitguragain) or visit my website at [ankitguragain.com.np](https://ankitguragain.com.np).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1e2327&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:0e75b6&height=100&section=footer" width="100%"/>
