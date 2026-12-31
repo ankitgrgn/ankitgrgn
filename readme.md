@@ -27,11 +27,12 @@ A mixed-methods study (46 businesses, 33 individuals) using OLS regression.
 ![Adobe XD](https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&logo=adobexd&logoColor=white)
 
 ### ✍️ Off the clock
-Fiction, poetry and essays on my literary blog: **[ankitguragain.com.np](https://ankitguragain.com.np)**
+Fiction, poetry and essays on my literary blog: **[fictionalankit.blogspot.com](https://fictionalankit.blogspot.com)**
 
 ### 🌐 Find me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitguragain)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Urfg31MAAAAJ)
-[![Blog](https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://ankitguragain.com.np)
+[![Personal Website](https://img.shields.io/badge/Personal_Website-2864B8?style=flat-square&logo=googlechrome&logoColor=white)](https://ankitguragain.com.np)
+[![Literary Blog](https://img.shields.io/badge/Literary_Blog-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://fictionalankit.blogspot.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2327,100:0e75b6&height=100&section=footer" width="100%"/>
